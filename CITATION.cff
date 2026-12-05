@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these scripts or data, please cite them as below."
+title: "Engineering figures for the review 'Structured CO2 sorbents: materials, contactors and performance per unit volume'"
+authors:
+  - family-names: "Rodriguez-Almaguer"
+    given-names: "Gabriela"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+license: MIT
+repository-code: "https://github.com/gabyralma/Engeering-figures"
+version: "0.1.0"

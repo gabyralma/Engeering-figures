@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sorbentfig"
+version = "0.1.0"
+description = "Figures and engineering calculations for a review of structured CO2 sorbents"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pandas", "matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
